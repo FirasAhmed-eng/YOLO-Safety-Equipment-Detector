@@ -1,0 +1,38 @@
+────────────────────────────────
+GPU:             NVIDIA GeForce RTX 4070 Ti
+Model:           YOLOv8n
+Input size:      640 × 640
+Batch size:      1
+Test images:     1,766
+Precision:       FP32
+
+Average latency: 9.17 ms
+P50 latency:     8.31 ms
+P95 latency:    12.90 ms
+FPS:            109.05
+
+
+────────────────────────────────
+
+GPU:             NVIDIA GeForce RTX 4070 Ti
+Model:           YOLOv8n
+Input size:      640 × 640
+Batch size:      1
+Test images:     1,766
+Precision:       FP16
+
+Benchmark Results
+-----------------
+Images:          1766
+Average latency: 6.11 ms
+FPS:             163.73
+P50 latency:     5.81 ms
+P95 latency:     8.45 ms
+
+Comparison  
+| Metric          | PyTorch FP32 | TensorRT FP16 |      Improvement |
+| --------------- | -----------: | ------------: | ---------------: |
+| Average latency |      9.17 ms |     6.11 ms   |    33.4% lower   |
+| P50 latency     |      8.31 ms |     5.81 ms   |    30.1% lower   |
+| P95 latency     |     12.90 ms |     8.45 ms   |    34.5% lower   |
+| FPS             |       109.05 |      163.73   |   50.1% higher   |
